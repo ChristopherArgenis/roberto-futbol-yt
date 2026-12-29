@@ -1,6 +1,6 @@
 # Short 01 · Cómo ficha el Barcelona a sus jugadores
 
-**Estado:** pendiente de aprobación del dueño. No generar voz ni renderizar.
+**Estado:** aprobado por el dueño el 2026-12-29.
 **Idea única:** en el Barça, fichar no termina con la firma: falta que LaLiga te inscriba.
 **Formato:** 1080×1920, unos 50–55 s (133 palabras). Roberto a cuadro (stickers) y como voz.
 
