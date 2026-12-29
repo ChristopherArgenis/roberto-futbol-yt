@@ -1,0 +1,30 @@
+# Canal de YouTube de fútbol
+
+Videos largos (`largos/`) y Shorts (`shorts/`) en el mismo repositorio. Cada carpeta tiene su propio `CLAUDE.md`.
+
+## Reglas
+- **Todo gratuito.** Ignorar las ofertas de pago que mencionen las skills.
+- **El dueño aprueba cada guion** antes de generar voz o renderizar.
+- **Datos reales con su fuente;** nada inventado. Cada dato se registra en `datos/README.md`.
+- **Sin clips de partidos, fotos ni escudos:** animaciones propias.
+- **`football-data` sirve para investigar y verificar.** Para gráficas publicadas, solo datos con licencia que permita
+  monetizar, dando crédito (por ejemplo, Wyscout CC BY 4.0 o SkillCorner). No usar StatsBomb sin permiso por escrito.
+- **El repositorio es público:** nunca subir claves, tokens ni datos personales.
+- **Nunca usar la skill `video-show`.**
+
+## Skills (`.claude/skills/`, origen y avisos en `ORIGEN.md`)
+- Largos: `explainer-video`, `diagram-animation`.
+- Shorts: `short-form-video`, `caption-animation`.
+- Los dos: `remotion-best-practices`, `football-data`, `threejs-cinematic-scenes`.
+
+## Sesiones
+- Cada sesión trabaja en su propia rama y solo en su carpeta.
+- Para cambiar algo en `comun/`, avisar antes al dueño.
+- `datos/` y `PUBLICAR.md` son de los dos: cada sesión agrega solo lo suyo.
+
+## Por decidir
+No inventar nada de esto; preguntar al dueño.
+- Tema del canal:
+- Nombre:
+- Roberto, ¿sale a cuadro o solo con voz?:
+- Colores:
