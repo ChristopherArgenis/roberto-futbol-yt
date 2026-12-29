@@ -7,6 +7,7 @@ Videos largos (`largos/`) y Shorts (`shorts/`) en el mismo repositorio. Cada car
 - **El dueño aprueba cada guion** antes de generar voz o renderizar.
 - **Datos reales con su fuente;** nada inventado. Cada dato se registra en `datos/README.md`.
 - **Sin clips de partidos, fotos ni escudos:** animaciones propias.
+  Única excepción, decidida por el dueño: los stickers de Roberto (`assets/stickers/`) se usan tal cual, con su camiseta del Barça.
 - **`football-data` sirve para investigar y verificar.** Para gráficas publicadas, solo datos con licencia que permita
   monetizar, dando crédito (por ejemplo, Wyscout CC BY 4.0 o SkillCorner). No usar StatsBomb sin permiso por escrito.
 - **El repositorio es público:** nunca subir claves, tokens ni datos personales.
@@ -26,5 +27,6 @@ Videos largos (`largos/`) y Shorts (`shorts/`) en el mismo repositorio. Cada car
 - **Nombre:** RobertoFutPro.
 - **Tema:** fútbol en general (noticias, historia, tácticas, datos y varios equipos), con el Barça como centro.
 - **Roberto:** sale a cuadro y también solo con voz, según el video.
+  Es fan del Barça, aunque hable de otros equipos.
 - **Colores:** azul `#14357A`, carmesí `#9C102D` y dorado `#DCA846`; apoyo: blanco hueso `#F3EFE3`.
   Tomados de `assets/fuente/hoja-personaje.jpg`.
