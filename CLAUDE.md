@@ -22,9 +22,9 @@ Videos largos (`largos/`) y Shorts (`shorts/`) en el mismo repositorio. Cada car
 - Para cambiar algo en `comun/`, avisar antes al dueño.
 - `datos/` y `PUBLICAR.md` son de los dos: cada sesión agrega solo lo suyo.
 
-## Por decidir
-No inventar nada de esto; preguntar al dueño.
-- Tema del canal:
-- Nombre:
-- Roberto, ¿sale a cuadro o solo con voz?:
-- Colores:
+## Canal (decidido por el dueño)
+- **Nombre:** RobertoFutPro.
+- **Tema:** fútbol en general (noticias, historia, tácticas, datos y varios equipos), con el Barça como centro.
+- **Roberto:** sale a cuadro y también solo con voz, según el video.
+- **Colores:** azul `#14357A`, carmesí `#9C102D` y dorado `#DCA846`; apoyo: blanco hueso `#F3EFE3`.
+  Tomados de `assets/fuente/hoja-personaje.jpg`.
