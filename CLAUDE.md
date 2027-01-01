@@ -16,7 +16,10 @@ Videos largos (`largos/`) y Shorts (`shorts/`) en el mismo repositorio. Cada car
 ## Skills (`.claude/skills/`, origen y avisos en `ORIGEN.md`)
 - Largos: `explainer-video`, `diagram-animation`.
 - Shorts: `short-form-video`, `caption-animation`.
-- Los dos: `remotion-best-practices`, `football-data`, `threejs-cinematic-scenes`.
+- Los dos: `remotion-best-practices`, `football-data`, `threejs-cinematic-scenes`, `watch`.
+- `watch` sirve para ver los resúmenes de partidos que pasa el dueño y sacar qué pasó. Solo con `--engine local`. Esos videos
+  no se suben al repositorio (van en `partidos/`, ignorada por git) ni se usan en los videos del canal: las jugadas se
+  recrean con animación propia, y los datos se contrastan con otra fuente.
 
 ## Sesiones
 - Cada sesión trabaja en su propia rama y solo en su carpeta.

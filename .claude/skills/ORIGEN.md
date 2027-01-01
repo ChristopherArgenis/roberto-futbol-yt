@@ -1,6 +1,6 @@
 # Origen de las skills
 
-Copiadas sin modificar el 2026-12-29. Licencias completas en `licencias/`.
+Copiadas sin modificar el 2026-12-29 (`watch`, el 2027-01-01). Licencias completas en `licencias/`.
 
 | Skill | Enlace | Commit | Licencia |
 |---|---|---|---|
@@ -11,6 +11,7 @@ Copiadas sin modificar el 2026-12-29. Licencias completas en `licencias/`.
 | diagram-animation | https://github.com/ChristopherArgenis/Py_UniversoDC_YT/tree/main/.claude/skills/diagram-animation (original: iart-ai) | `3859a85cb6dfc32b3913ef077932fb814f015c64` | MIT, iart.ai · `iart-ai-MIT.txt` |
 | short-form-video | https://github.com/ChristopherArgenis/Py_UniversoDC_YT/tree/main/.claude/skills/short-form-video (original: iart-ai) | `3859a85cb6dfc32b3913ef077932fb814f015c64` | MIT, iart.ai · `iart-ai-MIT.txt` |
 | caption-animation | https://github.com/ChristopherArgenis/Py_UniversoDC_YT/tree/main/.claude/skills/caption-animation (original: iart-ai) | `3859a85cb6dfc32b3913ef077932fb814f015c64` | MIT, iart.ai · `iart-ai-MIT.txt` |
+| watch | https://github.com/bradautomates/claude-video/tree/main/skills/watch | `03ceb42f7fa2c4439aca01752118044baabffb8f` | MIT · `claude-video-MIT.txt` |
 
 El commit es el del repositorio de donde se copió cada carpeta.
 
@@ -26,3 +27,6 @@ El commit es el del repositorio de donde se copió cada carpeta.
 - **threejs-cinematic-scenes:** sugiere ElevenLabs Music y modelos de imagen, que pueden costar: son opcionales.
 - **Las 4 de iart-ai:** traen publicidad de iart.ai, y caption-animation menciona AssemblyAI (de pago): usar Whisper
   local. Citan scripts (`contact-sheet.sh`, `probe-mp4.sh`, `seek-shot.sh`) que no vienen en las carpetas.
+- **watch:** usar solo `--engine local --no-whisper` (gratis, sin claves) y transcribir aparte con Whisper local. Los motores
+  Gemini, Groq y OpenAI piden clave y envían el video o su audio fuera: no usarlos. No se instaló el aviso de inicio
+  de sesión que trae el plugin. Necesita `yt-dlp` y `ffmpeg`.
