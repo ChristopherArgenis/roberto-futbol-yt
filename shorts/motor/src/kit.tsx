@@ -1,6 +1,6 @@
 import {loadFont} from '@remotion/fonts';
 import type {CSSProperties, ReactNode} from 'react';
-import {Easing, Img, interpolate, random, spring, staticFile, useCurrentFrame} from 'remotion';
+import {Easing, Img, getInputProps, interpolate, random, spring, staticFile, useCurrentFrame} from 'remotion';
 
 export const FPS = 30;
 export const C = {azul: '#14357A', noche: '#0B1B42', carmesi: '#9C102D', rojo: '#C8193F', oro: '#DCA846', hueso: '#F3EFE3', piel: '#EDAE89', pelo: '#4E2919', cielo: '#2F62C4', verde: '#2E9E5B', cesped: '#1E7A45'};
@@ -91,6 +91,7 @@ export const Subs = ({v}: {v: Voz}) => {
 	const t = useT();
 	const pags: Palabra[][] = [];
 	let act: Palabra[] = [];
+	if (getInputProps().mini) return null; // miniatura: sin subtítulo
 	for (const p of v.palabras) {
 		if (act.length && [...act, p].map((x) => x.t).join(' ').length > 22) { pags.push(act); act = []; }
 		act.push(p);
