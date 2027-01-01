@@ -1,6 +1,6 @@
 import {loadFont} from '@remotion/fonts';
 import type {CSSProperties, ReactNode} from 'react';
-import {Easing, Img, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
+import {Easing, Img, interpolate, random, spring, staticFile, useCurrentFrame} from 'remotion';
 
 export const FPS = 30;
 export const C = {azul: '#14357A', noche: '#0B1B42', carmesi: '#9C102D', rojo: '#C8193F', oro: '#DCA846', hueso: '#F3EFE3', piel: '#EDAE89', pelo: '#4E2919', cielo: '#2F62C4', verde: '#2E9E5B', cesped: '#1E7A45'};
@@ -176,3 +176,12 @@ export const Balon = ({x, y, r = 40, g = 0}: {x: number; y: number; r?: number; 
 		{[0, 72, 144, 216, 288].map((q) => <g key={q} transform={`rotate(${q})`}><path d="M0 -15 V-28" stroke="#111" strokeWidth="4" /><path d="M-11 -37 L0 -27 L11 -37" fill="#111" stroke="#111" strokeWidth="3" /></g>)}
 	</g>
 );
+/** Confeti que estalla en el segundo a. */
+export const Confeti = ({a}: {a: number}) => {
+	const t = useT() - a;
+	if (t < 0) return null;
+	return <svg width={1080} height={1920} style={{position: 'absolute'}}>{Array.from({length: 80}, (_, i) => {
+		const q = random('a' + i) * 6.28, s = 350 + random('s' + i) * 900, e = 1 - Math.exp(-t * 2);
+		return <rect key={i} width={16} height={26} rx={3} fill={[C.oro, C.rojo, C.cielo, C.hueso][i % 4]} transform={`translate(${540 + Math.cos(q) * s * e * 0.9} ${760 + Math.sin(q) * s * e + t * t * 300}) rotate(${t * 400 + i * 40})`} />;
+	})}</svg>;
+};

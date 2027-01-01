@@ -1,7 +1,7 @@
 import {Audio} from '@remotion/media';
 import type {FC, ReactNode} from 'react';
-import {AbsoluteFill, Sequence, random, staticFile} from 'remotion';
-import {Balon, C, FPS, Fondo, Fuente, Jugador, Lienzo, Oro, Roberto, Subs, T, Titulo, Voz, cuando, fijarTotal, muelle, sacudida, tramo, useT} from './kit';
+import {AbsoluteFill, Sequence, staticFile} from 'remotion';
+import {Balon, C, Confeti, FPS, Fondo, Fuente, Jugador, Lienzo, Oro, Roberto, Subs, T, Titulo, Voz, cuando, fijarTotal, muelle, sacudida, tramo, useT} from './kit';
 import voz from './voz-02.json';
 
 const V = voz as Voz[];
@@ -56,14 +56,6 @@ const pista = (t: number, k: K[]): [number, number] => {
 const Estela = ({de, a, p, c = C.oro}: {de: [number, number]; a: [number, number]; p: number; c?: string}) => p <= 0 ? null : (
 	<path d={`M${de[0]} ${de[1]} L${de[0] + (a[0] - de[0]) * p} ${de[1] + (a[1] - de[1]) * p}`} stroke={c} strokeWidth={9} strokeDasharray="20 13" strokeLinecap="round" opacity=".9" />
 );
-const Confeti = ({a}: {a: number}) => {
-	const t = useT() - a;
-	if (t < 0) return null;
-	return <svg width={1080} height={1920} style={{position: 'absolute'}}>{Array.from({length: 80}, (_, i) => {
-		const q = random('a' + i) * 6.28, s = 350 + random('s' + i) * 900, e = 1 - Math.exp(-t * 2);
-		return <rect key={i} width={16} height={26} rx={3} fill={[C.oro, C.rojo, C.cielo, C.hueso][i % 4]} transform={`translate(${540 + Math.cos(q) * s * e * 0.9} ${760 + Math.sin(q) * s * e + t * t * 300}) rotate(${t * 400 + i * 40})`} />;
-	})}</svg>;
-};
 /** Portería de frente, con red que se mueve al entrar el balón. */
 const Porteria = ({gol}: {gol: number}) => {
 	const t = useT(), d = Math.max(0, t - gol);

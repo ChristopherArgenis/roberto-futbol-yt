@@ -45,3 +45,18 @@ Copiar la plantilla por cada video, en su sección.
 **Miniatura:** primer cuadro del video.
 **Guion aprobado (fecha):** 2027-01-01
 **Antes de publicar:** abrir los enlaces de las fuentes y confirmar los datos. Mejor antes del derbi del 2 de enero.
+
+### 03 · Los puntos de los 20 equipos de LaLiga al cerrar 2026
+**Título:** ¿Cómo cerró tu equipo el 2026? Los 20 de LaLiga
+**Descripción:**
+> Los puntos de los 20 equipos de LaLiga al cierre de 2026, antes de la jornada 18, del último al primero.
+> Barça, Real Madrid, Atlético y Real Sociedad tienen un partido más: adelantaron la jornada 23 por la Supercopa.
+>
+> Canal hecho por aficionados, sin relación con LaLiga ni con ningún club.
+
+**Fuentes y créditos:** AFP, elDiario.es, El Gol Digital, Dongqiudi, LaLiga (enlaces en
+`shorts/guiones/03-tabla-laliga-cierre-2026.md`). Animación, música y efectos propios; voz sintética (Qwen3-TTS).
+**Hashtags:** #LaLiga #Barça #RealMadrid #Fútbol #Shorts
+**Miniatura:** primer cuadro del video.
+**Guion aprobado (fecha):** 2027-01-01
+**Antes de publicar:** abrir los enlaces de las fuentes y confirmar los puntos. Mejor antes de la jornada 18 (2 de enero).

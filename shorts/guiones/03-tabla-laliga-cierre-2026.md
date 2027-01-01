@@ -1,6 +1,6 @@
 # Short 03 · Cómo cerraron el 2026 los 20 equipos de LaLiga
 
-**Estado:** borrador. Pendiente de aprobación del dueño: sin voz ni render hasta entonces.
+**Estado:** guion aprobado por el dueño el 2027-01-01.
 **Idea única:** los puntos de los 20 equipos al cierre de 2026, contados del último al primero.
 **Formato:** 1080×1920, unos 36 s (113 palabras). Roberto a cuadro (stickers) y como voz.
 **Imagen:** tabla propia que se llena de abajo hacia arriba, con fichas de colores en lugar de escudos.
