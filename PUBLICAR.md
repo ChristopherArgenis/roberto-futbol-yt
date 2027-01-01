@@ -76,3 +76,19 @@ Copiar la plantilla por cada video, en su sección.
 **Miniatura:** primer cuadro del video.
 **Guion aprobado (fecha):** 2027-01-01
 **Antes de publicar:** abrir los enlaces de las fuentes y confirmar los datos.
+
+### 05 · Previa del derbi: Espanyol - Barça
+**Título:** Lamine tenía 1 año la última vez que esto pasó
+**Descripción:**
+> El Espanyol no le gana al Barça en Liga desde el 21 de febrero de 2009: 30 derbis seguidos. ¿Se acaba la racha este
+> sábado 2 de enero a las 21:00 (España)? Deja tu marcador. Los jugadores son caricaturas propias.
+>
+> Canal hecho por aficionados, sin relación con el FC Barcelona, el RCD Espanyol, LaLiga ni los jugadores.
+
+**Fuentes y créditos:** Flashscore, ESPN, La Grada, Las Voces del Pueblo, OneFootball, Tribuna, Soy Fútbol (enlaces en
+`shorts/guiones/05-previa-derbi-espanyol-barca.md`). Animación, música y efectos propios; voz sintética (Qwen3-TTS).
+**Hashtags:** #Derbi #Barça #Espanyol #LamineYamal #Shorts
+**Miniatura:** primer cuadro del video.
+**Guion aprobado (fecha):** 2027-01-01
+**Antes de publicar:** subirlo ANTES del partido (2 de enero, 21:00 de España). Revisar las bajas y a Lamine Yamal después
+de la rueda de prensa de Flick, y abrir los enlaces de las fuentes.

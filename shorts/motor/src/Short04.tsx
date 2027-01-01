@@ -25,7 +25,7 @@ const Gota = ({y}: {y: number}) => <g fill="#BFD9FF" opacity=".8">{[-1, 1].map((
 
 /** Remate de frente: quien tira, adónde va y qué hace el portero. */
 type TiroP = {q: Quien; g: number; dest: [number, number]; meta?: Quien; vuelo?: number; palo?: number; para?: boolean; lejos?: boolean; desde?: number};
-const Tiro = ({q, g, dest, meta = 'meta', vuelo = -1, palo, para, lejos, desde = 0}: TiroP) => {
+export const Tiro = ({q, g, dest, meta = 'meta', vuelo = -1, palo, para, lejos, desde = 0}: TiroP) => {
 	const t = useT(), golpe = (palo ?? g) - (lejos ? 0.5 : 0.38), z = lejos ? 0.66 : 0.86, ox = lejos ? 285 : 190, oy = lejos ? 30 : 20;
 	const S = ([x, y]: [number, number]): [number, number] => [ox + x * z, oy + y * z];
 	const pie: [number, number] = [330, 452], fin = S(dest), lar = S([dest[0] - 30, 62]);
@@ -52,10 +52,10 @@ const Tiro = ({q, g, dest, meta = 'meta', vuelo = -1, palo, para, lejos, desde =
 			<Balon x={bx} y={by} r={31 - (palo ? Math.max(u, w) : u) * 11} g={t * 620} />
 			{t < golpe - 0.05 && <g transform="translate(330 470)"><Gota y={0} /></g>}
 		</Cuadro>
-		<g transform={`translate(205 474) scale(${muelle(t, desde + 0.1, 11)})`}><Placa x={0} y={0} w={GENTE[q].nombre.length * 22 + 50} s={33} fondo={GENTE[q].kit === 'racing' ? '#0F6B3A' : C.carmesi}>{GENTE[q].nombre}</Placa></g>
+		<g transform={`translate(205 474) scale(${muelle(t, desde + 0.1, 11)})`}><Placa x={0} y={0} w={GENTE[q].nombre.length * 22 + 50} s={33} fondo={GENTE[q].kit === 'espanyol' ? '#1B57B0' : GENTE[q].kit === 'racing' ? '#0F6B3A' : C.carmesi}>{GENTE[q].nombre}</Placa></g>
 	</>;
 };
-const Gol = ({a, n}: {a: number; n: string}) => { const t = useT(), p = muelle(t, a + 0.05, 9); return t < a ? null : <g transform={`translate(700 404) rotate(-5) scale(${p * 0.8})`}><rect x={-165} y={-66} width={330} height={132} rx={24} fill={C.oro} stroke={N} strokeWidth={9} /><T x={0} y={36} s={102} c={N}>{n}</T></g>; };
+export const Gol = ({a, n}: {a: number; n: string}) => { const t = useT(), p = muelle(t, a + 0.05, 9); return t < a ? null : <g transform={`translate(700 404) rotate(-5) scale(${p * 0.8})`}><rect x={-165} y={-66} width={330} height={132} rx={24} fill={C.oro} stroke={N} strokeWidth={9} /><T x={0} y={36} s={102} c={N}>{n}</T></g>; };
 
 const Gancho = () => <Titulo fijo tam={172}><Oro>¡9 GOLES!</Oro></Titulo>;
 const Portada = () => {

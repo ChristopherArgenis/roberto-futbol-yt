@@ -2,7 +2,7 @@ import {C, T} from './kit';
 
 /** Caricaturas propias de futbolistas: peinado, barba, piel y dorsal. Sin fotos, escudos ni marcas. */
 type Pelo = 'rizos' | 'rizosCortos' | 'corto' | 'medio' | 'rapado';
-type Kit = 'barca' | 'racing' | 'portero' | 'porteroB';
+type Kit = 'barca' | 'espanyol' | 'racing' | 'portero' | 'porteroB';
 type Rasgos = {nombre: string; n?: number; kit: Kit; piel: string; pelo: Pelo; color: string; puntas?: string; barba: number; alto?: number; cejas?: number};
 export const GENTE = {
 	lamine: {nombre: 'LAMINE YAMAL', n: 10, kit: 'barca', piel: '#A56C47', pelo: 'rizos', color: '#1f140e', puntas: '#C9994C', barba: 0, cejas: 5},
@@ -13,12 +13,20 @@ export const GENTE = {
 	maguette: {nombre: 'MAGUETTE', kit: 'racing', piel: '#5E3926', pelo: 'rapado', color: '#0f0a08', barba: 0.3, alto: 1.05},
 	zabiri: {nombre: 'ZABIRI', kit: 'racing', piel: '#CB9870', pelo: 'rizosCortos', color: '#1a110c', barba: 0.3},
 	villalibre: {nombre: 'VILLALIBRE', kit: 'racing', piel: '#EBB893', pelo: 'medio', color: '#3a2618', barba: 0.9},
+	dejong: {nombre: 'DE JONG', n: 21, kit: 'barca', piel: '#F3C6A5', pelo: 'medio', color: '#C79A55', barba: 0.12, cejas: 4},
+	christensen: {nombre: 'CHRISTENSEN', n: 15, kit: 'barca', piel: '#F2C4A2', pelo: 'corto', color: '#A87B48', barba: 0.5, cejas: 4, alto: 1.03},
+	gerard: {nombre: 'GERARD MARTÍN', n: 18, kit: 'barca', piel: '#EDBB96', pelo: 'corto', color: '#4a2f1d', barba: 0.3, cejas: 5},
+	delapena: {nombre: 'DE LA PEÑA', kit: 'espanyol', piel: '#E9B48E', pelo: 'rapado', color: '#3a261a', barba: 0.4, cejas: 6},
+	perico1: {nombre: '', kit: 'espanyol', piel: '#EDBB96', pelo: 'corto', color: '#3b281b', barba: 0.25},
+	perico2: {nombre: '', kit: 'espanyol', piel: '#DDA67E', pelo: 'medio', color: '#1f1510', barba: 0.6},
+	perico3: {nombre: '', kit: 'espanyol', piel: '#8A5A3C', pelo: 'rizosCortos', color: '#130d0a', barba: 0.2},
 	meta: {nombre: 'AGIRREZABALA', kit: 'portero', piel: '#EBB893', pelo: 'corto', color: '#3b281b', barba: 0.3},
 	metaB: {nombre: '', kit: 'porteroB', piel: '#EFBD99', pelo: 'corto', color: '#4a3020', barba: 0.15},
 } satisfies Record<string, Rasgos>;
 export type Quien = keyof typeof GENTE;
 const KIT: Record<Kit, {a: string; b: string; manga: string; short: string; media: string; num: string}> = {
 	barca: {a: '#163C86', b: '#A3123A', manga: '#163C86', short: '#14306B', media: '#14306B', num: C.oro},
+	espanyol: {a: '#F7F8FB', b: '#1F6FD1', manga: '#1F6FD1', short: '#1B57B0', media: '#1B57B0', num: '#fff'},
 	racing: {a: '#FBFBF7', b: '#FBFBF7', manga: '#138A4B', short: '#191b20', media: '#191b20', num: '#fff'},
 	portero: {a: '#F2C230', b: '#F2C230', manga: '#F2C230', short: '#F2C230', media: '#F2C230', num: '#222'},
 	porteroB: {a: '#35B57A', b: '#35B57A', manga: '#35B57A', short: '#35B57A', media: '#35B57A', num: '#fff'},
@@ -44,7 +52,7 @@ const punta = ([x, y]: Pt, a: number, l: number): Pt => [x + Math.sin(a) * l, y 
 const ent = ([a, b]: Pt, [c, d]: Pt, q: number): Pt => [a + (c - a) * q, b + (d - b) * q];
 const L = (...p: Pt[]) => 'M' + p.map((q) => q.join(' ')).join(' L');
 
-const Cabeza = ({r, cara}: {r: Rasgos; cara: string}) => {
+export const Cabeza = ({r, cara}: {r: Rasgos; cara: string}) => {
 	const pel = r.color, osc = {fill: 'none', stroke: NEGRO, strokeLinecap: 'round' as const};
 	const bolas = (n: number, rad: number, ax: number, ay: number, y0: number, a0 = Math.PI, a1 = 2 * Math.PI) => Array.from({length: n}, (_, i) => { const a = a0 + ((a1 - a0) * i) / (n - 1); return [ax * Math.cos(a), y0 + ay * Math.sin(a), rad] as const; });
 	const rizos = r.pelo === 'rizos' ? [...bolas(9, 13, 37, 42, -388), ...bolas(7, 13, 25, 29, -397), ...bolas(4, 12, 12, 14, -404)] : r.pelo === 'rizosCortos' ? [...bolas(11, 8.5, 33, 30, -391), ...bolas(8, 9, 23, 20, -397), ...bolas(5, 9, 11, 9, -402)] : [];
@@ -97,7 +105,7 @@ export const Persona = ({q, x, y, k = 1, pose = quieto(), espejo}: {q: Quien; x:
 			{r.n && <g transform={espejo ? 'translate(28 0) scale(-1 1) translate(-28 0)' : undefined}><T x={28} y={-152} s={30} c={c.num}>{r.n}</T></g>}
 			<path d="M-17 -335 V-300 H17 V-335Z" fill={r.piel} stroke={NEGRO} strokeWidth={5} /><path d="M-16 -326 Q0 -308 16 -326 V-314 H-16Z" fill="#000" opacity=".18" />
 			<clipPath id={id}><path d="M-20 -318 Q-58 -314 -68 -292 L-50 -182 H50 L68 -292 Q58 -314 20 -318 Q0 -296 -20 -318Z" /></clipPath>
-			<g clipPath={`url(#${id})`}><rect x={-80} y={-330} width={160} height={160} fill={c.a} />{r.kit === 'barca' && [-58, -12, 34].map((w) => <rect key={w} x={w} y={-330} width={24} height={160} fill={c.b} />)}{r.kit === 'racing' && <path d="M-80 -330 H-48 L-40 -170 H-80Z M80 -330 H48 L40 -170 H80Z" fill="#138A4B" />}<path d="M30 -330 L66 -290 L46 -170 H24 Q44 -240 30 -330Z" fill="#000" opacity=".13" /></g>
+			<g clipPath={`url(#${id})`}><rect x={-80} y={-330} width={160} height={160} fill={c.a} />{(r.kit === 'barca' || r.kit === 'espanyol') && [-58, -12, 34].map((w) => <rect key={w} x={w} y={-330} width={24} height={160} fill={c.b} />)}{r.kit === 'racing' && <path d="M-80 -330 H-48 L-40 -170 H-80Z M80 -330 H48 L40 -170 H80Z" fill="#138A4B" />}<path d="M30 -330 L66 -290 L46 -170 H24 Q44 -240 30 -330Z" fill="#000" opacity=".13" /></g>
 			<path d="M-20 -318 Q-58 -314 -68 -292 L-50 -182 H50 L68 -292 Q58 -314 20 -318 Q0 -296 -20 -318Z" fill="none" stroke={NEGRO} strokeWidth={5.5} strokeLinejoin="round" />
 			<Cabeza r={r} cara={pose.cara ?? 'feliz'} />
 			{pose.bi[0] <= -1.9 && brazo(hi, pose.bi)}{pose.bd[0] >= 1.9 && brazo(hd, pose.bd)}

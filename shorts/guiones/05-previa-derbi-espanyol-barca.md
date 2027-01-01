@@ -1,10 +1,10 @@
 # Short 05 · Previa del derbi: Espanyol - Barça
 
-**Estado:** borrador. Pendiente de aprobación del dueño: sin voz ni render hasta entonces.
+**Estado:** guion aprobado por el dueño el 2027-01-01. Video hecho, pendiente de su aprobación.
 **Partido:** LaLiga 2026/27, jornada 18, sábado 2 de enero de 2027, 21:00 (España), RCDE Stadium.
 **Caduca:** publicar antes del partido.
 **Idea única:** el Espanyol lleva casi 18 años sin ganarle al Barça en Liga. ¿Se acaba la racha?
-**Formato:** 1080×1920, unos 41 s (116 palabras). Roberto a cuadro (stickers) y como voz.
+**Formato:** 1080×1920, 38.6 s (116 palabras). Roberto a cuadro (stickers) y como voz.
 **Imagen:** caricaturas propias de los jugadores (las del Short 04), sin fotos ni escudos.
 
 | # | Voz (Roberto) | Texto en pantalla | Imagen | Sticker |
@@ -15,7 +15,7 @@
 | 4 | Y este sábado hay otro, en casa del Espanyol. | SÁB 2 ENE · 21:00 ESPAÑA · 14:00 CDMX | Los dos equipos frente a frente | `r08-c03` lentes |
 | 5 | El Barça llega líder y con doce victorias seguidas en Liga. | LÍDER · 12 SEGUIDAS | Doce balones en fila | `r01-c01` celebra |
 | 6 | Pero ¡ojo! El Espanyol lleva siete jornadas sin perder. | 7 JORNADAS SIN PERDER | Racha blanquiazul que sube | `r04-c03` se rasca la cabeza |
-| 7 | En el Barça no estarán De Jong ni Christensen, lesionados, ni Gerard Martín, sancionado. | BAJAS: DE JONG · CHRISTENSEN · GERARD MARTÍN | Tres siluetas con la camiseta; cruz roja y tarjeta | `r01-c05` mano a la cara |
+| 7 | En el Barça no estarán De Jong ni Christensen, lesionados, ni Gerard Martín, sancionado. | BAJAS: DE JONG · CHRISTENSEN · GERARD MARTÍN | Caricaturas de los tres; cruz roja y tarjeta | `r01-c05` mano a la cara |
 | 8 | ¿La buena noticia? Lamine ya entrena y apunta a volver. | ¿VUELVE LAMINE? | Lamine corre con el balón | `r01-c04` GOAL! |
 | 9 | Deja tu marcador en los comentarios. Y recuerda: cuando el Espanyol ganó por última vez… | ¿TU MARCADOR? | Marcador con signos de pregunta; enlaza con la escena 1 | `r02-c06` pulgar arriba |
 
@@ -27,6 +27,7 @@
 - Edad de Lamine Yamal (nació el 13 de julio de 2007; tenía 19 meses): [Wikipedia](https://en.wikipedia.org/wiki/Lamine_Yamal).
 - Barça líder, 12 seguidas, y Espanyol 7 jornadas sin perder: [Las Voces del Pueblo](https://www.lasvocesdelpueblo.com/el-barca-estrena-el-ano-en-casa-de-un-espanyol-que-suma-siete-jornadas-sin-perder/).
 - Bajas del Barça: [OneFootball](https://onefootball.com/es/noticias/las-novedades-del-barca-para-el-derbi-44045311) y [Tribuna](https://tribuna.com/en/news/2026-12-31-barcelona-receive-joan-garcia-boost-ahead-of-espanyol-derby/).
+- Sanción de Gerard Martín y regreso de Lamine (1 de enero): [El Nacional](https://www.elnacional.cat/es/deportes/hansi-flick-tiene-novedad-partido-barca-contra-espanyol_1746465_102.html).
 - Regreso de Lamine: [Soy Fútbol](https://www.soyfutbol.com/ligas/lamine-yamal-vuelve-a-entrenar-y-apunta-al-derbi-ante-espanyol-lo-arriesgara-flick-20261230-0029.html).
 
 ## Diferencias entre fuentes
