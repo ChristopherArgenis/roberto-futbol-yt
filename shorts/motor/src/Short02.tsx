@@ -188,7 +188,7 @@ const E5: FC<P> = ({v}) => {
 				<Jugador x={160 + q * 130} y={440} k={0.95} triste={t > pa} /><Jugador x={740 - q * 130} y={440} k={0.95} {...REAL} triste={t > pa} />
 				<Balon x={450} y={200 - Math.sin(tramo(t, 0.3, pa) * Math.PI) * 130} r={38} g={t * 300} />
 				<Placa x={235} y={450} w={400} s={38}>GERARD MARTÍN</Placa>
-				{t > pa && <g transform={`translate(450 75) scale(${muelle(t, pa, 8) * 0.95})`}><path d={Array.from({length: 20}, (_, i) => `${i ? 'L' : 'M'}${Math.cos(i * 0.314) * (i % 2 ? 135 : 190)} ${Math.sin(i * 0.314) * (i % 2 ? 72 : 104)}`).join('') + 'Z'} fill={C.oro} stroke={N} strokeWidth={8} /><T x={0} y={22} s={62} c={N}>¡FALTA!</T></g>}
+				{t > pa && <g transform={`translate(450 20) scale(${muelle(t, pa, 8) * 0.8})`}><path d={Array.from({length: 20}, (_, i) => `${i ? 'L' : 'M'}${Math.cos(i * 0.314) * (i % 2 ? 135 : 190)} ${Math.sin(i * 0.314) * (i % 2 ? 72 : 104)}`).join('') + 'Z'} fill={C.oro} stroke={N} strokeWidth={8} /><T x={0} y={22} s={62} c={N}>¡FALTA!</T></g>}
 			</g> : <g>
 				<g transform={`translate(450 245) scale(${muelle(t, re - 0.15, 12)})`}>
 					<rect x={-420} y={-235} width={840} height={450} rx={30} fill="#071230" stroke="#8FA0C4" strokeWidth={14} />
@@ -197,7 +197,7 @@ const E5: FC<P> = ({v}) => {
 					<path d="M-370 -130 V-190 H-310 M370 -130 V-190 H310 M-370 110 V170 H-310 M370 110 V170 H310" fill="none" stroke={roja ? '#FF4A62' : C.oro} strokeWidth={10} />
 					<Placa x={-262} y={-120} w={150} s={50} fondo={t > va ? C.oro : '#33436b'} c={N}>VAR</Placa>
 				</g>
-				{t > ro && <g transform={`translate(450 245) rotate(${t * 20})`} opacity=".45">{Array.from({length: 12}, (_, i) => <path key={i} d="M0 0 L-38 -420 H38Z" fill="#E3122F" transform={`rotate(${i * 30})`} />)}</g>}
+				{t > ro && <g transform={`translate(450 245) rotate(${t * 20})`} opacity=".45">{Array.from({length: 12}, (_, i) => <path key={i} d="M0 0 L-24 -262 H24Z" fill="#E3122F" transform={`rotate(${i * 30})`} />)}</g>}
 				<g transform={`translate(450 ${245 + (1 - muelle(t, am, 11)) * 320}) rotate(${-7 + sacudida(t, ro, 6)}) scale(${Math.max(0.03, Math.abs(Math.cos(giro * Math.PI)))} 1)`}>
 					<rect x={-122} y={-175} width={244} height={350} rx={26} fill={roja ? '#E3122F' : '#FFD21F'} stroke="#fff" strokeWidth={12} /><path d="M-84 120 L40 -140 H84 L-40 140Z" fill="#fff" opacity=".2" />
 				</g>
@@ -238,7 +238,7 @@ const E7: FC<P> = ({v}) => {
 	const t = useT();
 	const so = cuando(v, 'soltó') - 0.15, g = cuando(v, 'Golazo'), d = g - 0.5, q = tramo(t, d, g), tras = Math.max(0, t - g);
 	const z = 0.62 + 0.43 * tramo(t, d - 0.1, g + 0.05);
-	const bx = 430 + 300 * q, by = 560 - 455 * q - Math.sin(q * Math.PI) * 60 + Math.min(tras * tras * 600, 230);
+	const bx = 430 + 300 * q, by = 510 - 405 * q - Math.sin(q * Math.PI) * 60 + Math.min(tras * tras * 600, 230);
 	return <>
 		{t < so ? <Titulo tam={118}>ENTRA <Oro>CANCELO</Oro></Titulo> : t < g ? <Titulo a={so} tam={150}><Oro>51'</Oro></Titulo> : <Titulo a={g} tam={150}><Oro>¡GOLAZO!</Oro></Titulo>}
 		<Lienzo>
@@ -257,7 +257,7 @@ const E7: FC<P> = ({v}) => {
 					<Porteria gol={g} />
 					<Jugador x={430 + 130 * tramo(t, d + 0.15, g + 0.1)} y={366 - 30 * Math.sin(tramo(t, d + 0.15, g + 0.2) * Math.PI)} k={0.5} {...PORTERO} {...tono(3)} brazos={tramo(t, d + 0.1, g)} />
 					<Jugador x={190} y={450} k={0.56} {...REAL} {...tono(1)} /><Jugador x={640} y={440} k={0.56} {...REAL} {...tono(4)} />
-					<g opacity={1 - tramo(t, d, d + 0.2)}><Jugador x={350} y={640} k={0.75} {...tono(4)} brazos={0.2} /></g>
+					<g opacity={1 - tramo(t, d, d + 0.2)}><Jugador x={350} y={585} k={0.72} {...tono(4)} brazos={0.2} /></g>
 					<Balon x={bx} y={by + (t < d ? 50 : 50 * (1 - q))} r={38 - 14 * q} g={t * 600} />
 				</g>
 				<g opacity={t < g ? muelle(t, so + 0.2) : 0}><Placa x={680} y={446} w={370} s={37}>FUERA DEL ÁREA</Placa></g>
