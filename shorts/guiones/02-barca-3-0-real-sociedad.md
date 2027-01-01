@@ -3,7 +3,7 @@
 **Estado:** guion aprobado por el dueño el 2027-01-01.
 **Partido:** LaLiga 2026/27, jornada 17, 19 de diciembre de 2026, Spotify Camp Nou.
 **Idea única:** el Barça jugó más de medio partido con uno menos y aun así ganó 3-0.
-**Formato:** 1080×1920, unos 44 s (130 palabras). Roberto a cuadro (stickers) y como voz.
+**Formato:** 1080×1920, unos 41 s (130 palabras). Roberto a cuadro (stickers) y como voz.
 **Imagen:** cancha y jugadores animados propios, sin escudos ni caras. En las jugadas se lee "Recreación": las
 posiciones y trayectorias son aproximadas.
 
