@@ -5,6 +5,7 @@ import difflib, json, os, re, subprocess, sys, unicodedata
 import numpy as np
 import soundfile as sf
 from faster_whisper import WhisperModel
+from numeros import letras
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 V = sys.argv[1]; g = json.load(open(f"guiones/{V}.json"))
 assert g["aprobado"], "Guion sin aprobar"
@@ -12,7 +13,7 @@ w = WhisperModel("small", device="cpu", compute_type="int8")
 SIL = "silenceremove=start_periods=1:start_threshold=-45dB"
 F = (f"highpass=f=60,{SIL},areverse,{SIL},areverse,apad=pad_dur=0.12,"
      "acompressor=threshold=-20dB:ratio=2:attack=12:release=180,loudnorm=I=-16:TP=-1.5")
-norm = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode())
+norm = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", letras(s).lower()).encode("ascii", "ignore").decode())
 os.makedirs(f"public/voz/{V}", exist_ok=True); out = []
 for i, e in enumerate(g["escenas"], 1):
     toks = [(m[1], m[2] or m[1]) for m in re.finditer(r"([^\s{]+)(?:\{([^}]*)\})?", e)]

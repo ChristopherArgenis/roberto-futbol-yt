@@ -3,9 +3,10 @@
 import difflib, json, os, re, subprocess, sys, unicodedata
 import numpy as np, soundfile as sf
 from faster_whisper import WhisperModel
+from numeros import letras
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 V, S = sys.argv[1:3]; g = json.load(open(f"guiones/{V}.json")); D = f"out/crudo-voz/{V}/"
-norm = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode())
+norm = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", letras(s).lower()).encode("ascii", "ignore").decode())
 x, sr = sf.read(D + f"toma-{S}.wav")
 pcm = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", D + f"toma-{S}.wav", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
 hw = [w for s in WhisperModel("small", device="cpu", compute_type="int8").transcribe(pcm, language="es", word_timestamps=True)[0] for w in s.words]
