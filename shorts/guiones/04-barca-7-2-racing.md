@@ -1,9 +1,9 @@
 # Short 04 · El partido más goleador del Barça: 7-2 al Racing
 
-**Estado:** guion aprobado por el dueño el 2027-01-01. Pidió jugadores más parecidos a los reales: caricaturas propias, sin fotos ni escudos.
+**Estado:** guion aprobado por el dueño el 2027-01-01. Video hecho, pendiente de su aprobación. Pidió jugadores más parecidos a los reales: caricaturas propias, sin fotos ni escudos.
 **Partido:** LaLiga 2026/27, jornada 6, 16 de septiembre de 2026, Spotify Camp Nou.
 **Idea única:** nueve goles en una noche de diluvio, el partido del Barça con más goles de esta LaLiga en 2026.
-**Formato:** 1080×1920, unos 39 s (123 palabras). Roberto a cuadro (stickers) y como voz.
+**Formato:** 1080×1920, 43.9 s (123 palabras). Roberto a cuadro (stickers) y como voz.
 **Imagen:** cancha y jugadores animados propios, con lluvia; sin escudos ni fotos. En las jugadas se lee "Recreación
 aproximada". Un marcador fijo va subiendo gol a gol.
 
