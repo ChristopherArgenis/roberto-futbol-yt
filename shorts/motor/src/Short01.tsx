@@ -9,7 +9,6 @@ const PAUSA = [0.1, 0.2, 0.15, 0.2, 0.2, 0.25, 0.2, 0.55, 0];
 const largos = V.map((v, i) => Math.round((v.dur + PAUSA[i]) * FPS));
 const inicios = largos.map((_, i) => largos.slice(0, i).reduce((a, b) => a + b, 0));
 export const TOTAL = largos.reduce((a, b) => a + b, 0);
-fijarTotal(TOTAL);
 
 type P = {v: Voz};
 const Gancho = () => <Titulo fijo tam={100}><Oro>55 MILLONES…</Oro><br />¿Y NO JUEGAS?</Titulo>;
@@ -256,7 +255,9 @@ const SFX: [number, string, string, number, number][] = [
 ];
 const En = ({s, children}: {s: number; children: ReactNode}) => <Sequence from={Math.round(s * FPS)} layout="none">{children}</Sequence>;
 
-export const Short01 = () => (
+export const Short01 = () => {
+	fijarTotal(TOTAL);
+	return (
 	<AbsoluteFill style={{background: C.noche}}>
 		<Fondo />
 		{ESC.map((E, i) => (
@@ -270,4 +271,5 @@ export const Short01 = () => (
 		{SFX.map(([e, w, a, vol, d], i) => <En key={i} s={inicios[e] / FPS + cuando(V[e], w) + d}><Audio src={staticFile(`audio/${a}.wav`)} volume={vol} /></En>)}
 		<Audio src={staticFile('audio/musica.wav')} loop volume={0.13} />
 	</AbsoluteFill>
-);
+	);
+};

@@ -1,6 +1,6 @@
 # Short 02 · Barça 3-0 Real Sociedad, con diez jugadores
 
-**Estado:** borrador. Pendiente de aprobación del dueño: sin voz ni render hasta entonces.
+**Estado:** guion aprobado por el dueño el 2027-01-01.
 **Partido:** LaLiga 2026/27, jornada 17, 19 de diciembre de 2026, Spotify Camp Nou.
 **Idea única:** el Barça jugó más de medio partido con uno menos y aun así ganó 3-0.
 **Formato:** 1080×1920, unos 44 s (130 palabras). Roberto a cuadro (stickers) y como voz.

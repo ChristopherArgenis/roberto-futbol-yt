@@ -30,3 +30,18 @@ Copiar la plantilla por cada video, en su sección.
 **Miniatura:** primer cuadro del video.
 **Guion aprobado (fecha):** 2026-12-29
 **Antes de publicar:** abrir los enlaces de las fuentes y confirmar los datos.
+
+### 02 · Barça 3-0 Real Sociedad con diez jugadores
+**Título:** El Barça se quedó con 10… y ganó 3-0
+**Descripción:**
+> Gol a los 34 segundos, roja en el 38' y victoria número 12 seguida: así fue el Barça 3-0 Real Sociedad del 19 de
+> diciembre de 2026. Las jugadas son recreaciones animadas con posiciones aproximadas.
+>
+> Canal hecho por aficionados, sin relación con el FC Barcelona, la Real Sociedad ni LaLiga.
+
+**Fuentes y créditos:** ESPN, AP, Win Sports, Terrikon, OKDiario, Goal, beIN Sports, El Nacional (enlaces en
+`shorts/guiones/02-barca-3-0-real-sociedad.md`). Animación, música y efectos propios; voz sintética (Qwen3-TTS).
+**Hashtags:** #Barça #Raphinha #RealSociedad #LaLiga #Shorts
+**Miniatura:** primer cuadro del video.
+**Guion aprobado (fecha):** 2027-01-01
+**Antes de publicar:** abrir los enlaces de las fuentes y confirmar los datos. Mejor antes del derbi del 2 de enero.

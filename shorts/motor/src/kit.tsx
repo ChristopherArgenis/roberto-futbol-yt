@@ -124,20 +124,20 @@ export const T = ({x, y, s = 40, c = C.hueso, children, a = 'middle', w = 900}: 
 );
 
 /** Jugador genérico, sin parecido con nadie real. Alto ≈ 400, pies en (0,0). */
-export const Jugador = ({x, y, k = 1, brazos = 0, triste = false, color1 = C.azul, color2 = C.carmesi}: {x: number; y: number; k?: number; brazos?: number; triste?: boolean; color1?: string; color2?: string}) => {
+export const Jugador = ({x, y, k = 1, brazos = 0, triste = false, color1 = C.azul, color2 = C.carmesi, piel = C.piel, pelo = C.pelo}: {x: number; y: number; k?: number; brazos?: number; triste?: boolean; color1?: string; color2?: string; piel?: string; pelo?: string}) => {
 	const L = {stroke: '#1d120e', strokeWidth: 7, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
 	const id = 'cam' + color1.slice(1) + color2.slice(1);
 	return (
 		<g transform={`translate(${x} ${y}) scale(${k})`}>
 			<ellipse cx="0" cy="2" rx="100" ry="14" fill="#000" opacity=".28" />
 			<g {...L}>
-				<path d="M-42 -105 L-46 -22 H-14 L-8 -105Z M42 -105 L46 -22 H14 L8 -105Z" fill={C.piel} />
+				<path d="M-42 -105 L-46 -22 H-14 L-8 -105Z M42 -105 L46 -22 H14 L8 -105Z" fill={piel} />
 				<path d="M-47 -62 L-46 -20 H-13 L-10 -62Z M47 -62 L46 -20 H13 L10 -62Z" fill={color1} />
 				<path d="M-62 0 Q-62 -24 -30 -24 H-10 V0Z M62 0 Q62 -24 30 -24 H10 V0Z" fill="#20242f" />
 				<path d="M-56 -160 L-60 -92 H-4 L0 -116 L4 -92 H60 L56 -160Z" fill={color1} />
 				{[-1, 1].map((d) => (
 					<g key={d} transform={`translate(${d * 56} -236) rotate(${d * (18 - brazos * 140)})`}>
-						<path d={`M-14 0 L-13 92 Q0 108 13 92 L14 0Z`} fill={C.piel} />
+						<path d={`M-14 0 L-13 92 Q0 108 13 92 L14 0Z`} fill={piel} />
 						<path d="M-23 -14 L-21 46 H21 L23 -14Z" fill={d < 0 ? color1 : color2} />
 					</g>
 				))}
@@ -145,10 +145,10 @@ export const Jugador = ({x, y, k = 1, brazos = 0, triste = false, color1 = C.azu
 				<path d="M-64 -252 Q0 -274 64 -252 L58 -142 H-58Z" fill={color1} />
 				<g clipPath={`url(#${id})`} stroke="none">{[-46, -4, 38].map((q) => <rect key={q} x={q} y={-280} width={21} height={150} fill={color2} />)}</g>
 				<path d="M-64 -252 Q0 -274 64 -252 L58 -142 H-58Z" fill="none" />
-				<path d="M-18 -276 V-256 Q0 -240 18 -256 V-276Z" fill={C.piel} />
-				<circle cx="-62" cy="-332" r="14" fill={C.piel} /><circle cx="62" cy="-332" r="14" fill={C.piel} />
-				<path d="M-62 -350 Q-62 -270 0 -268 Q62 -270 62 -350 Q50 -400 0 -400 T-62 -350Z" fill={C.piel} />
-				<path d="M-66 -335 Q-82 -420 -10 -424 Q74 -430 66 -335 Q54 -352 50 -374 Q10 -362 -22 -382 Q-50 -372 -66 -335Z" fill={C.pelo} />
+				<path d="M-18 -276 V-256 Q0 -240 18 -256 V-276Z" fill={piel} />
+				<circle cx="-62" cy="-332" r="14" fill={piel} /><circle cx="62" cy="-332" r="14" fill={piel} />
+				<path d="M-62 -350 Q-62 -270 0 -268 Q62 -270 62 -350 Q50 -400 0 -400 T-62 -350Z" fill={piel} />
+				<path d="M-66 -335 Q-82 -420 -10 -424 Q74 -430 66 -335 Q54 -352 50 -374 Q10 -362 -22 -382 Q-50 -372 -66 -335Z" fill={pelo} />
 			</g>
 			<circle cx="-24" cy="-326" r="8" fill="#1d120e" /><circle cx="24" cy="-326" r="8" fill="#1d120e" />
 			<path d={triste ? 'M-16 -290 Q0 -304 16 -290' : 'M-20 -302 Q0 -280 20 -302'} fill="none" {...L} strokeWidth={6} />
