@@ -60,3 +60,19 @@ Copiar la plantilla por cada video, en su sección.
 **Miniatura:** primer cuadro del video.
 **Guion aprobado (fecha):** 2027-01-01
 **Antes de publicar:** abrir los enlaces de las fuentes y confirmar los puntos. Mejor antes de la jornada 18 (2 de enero).
+
+### 04 · Barça 7-2 Racing: el partido más goleador
+**Título:** 9 goles bajo un diluvio: el partido más loco del Barça
+**Descripción:**
+> Barça 7-2 Racing de Santander, 16 de septiembre de 2026: el partido del Barça con más goles en esta LaLiga, al cierre
+> de 2026. Triplete de Raphinha y desquite de Lamine Yamal. Las jugadas son recreaciones animadas aproximadas y los
+> jugadores, caricaturas propias.
+>
+> Canal hecho por aficionados, sin relación con el FC Barcelona, el Racing de Santander, LaLiga ni los jugadores.
+
+**Fuentes y créditos:** ESPN, Infobae, Racinguismo, Football España, Oeste Ideas, AFP (enlaces en
+`shorts/guiones/04-barca-7-2-racing.md`). Animación, música y efectos propios; voz sintética (Qwen3-TTS).
+**Hashtags:** #Barça #LamineYamal #Raphinha #LaLiga #Shorts
+**Miniatura:** primer cuadro del video.
+**Guion aprobado (fecha):** 2027-01-01
+**Antes de publicar:** abrir los enlaces de las fuentes y confirmar los datos.

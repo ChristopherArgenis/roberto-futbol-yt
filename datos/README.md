@@ -25,3 +25,4 @@ debe permitir monetizar.
 | Penalti fallado por Lamine Yamal | https://oesteideas.com/2026/09/17/barcelona-goleo-racing-santander-7-2/ | Hecho citado, sin copiar texto ni base de datos | Por confirmar | Oeste Ideas | 2027-01-01 | Short 04 |
 | Resultados del Barça en LaLiga 2026/27 | https://culerpedia.com/en/matches/ | Hecho citado, sin copiar texto ni base de datos | Por confirmar | Culerpedia | 2027-01-01 | Short 04 |
 | 71 goles en 18 partidos | https://laquiniela.es/el-barcelona-de-flick-es-campeon-de-invierno-51-puntos-71-goles-y-una-racha-de-doce-victorias/ | Hecho citado, sin copiar texto ni base de datos | Por confirmar | La Quiniela | 2027-01-01 | Short 04 |
+| Dorsales del Barça 2026/27 | https://www.fcbarcelona.com/en/news/4570894/202627-first-team-jersey-numbers-confirmed | Hecho citado, sin copiar texto ni base de datos | Por confirmar | FC Barcelona | 2027-01-01 | Short 04 |

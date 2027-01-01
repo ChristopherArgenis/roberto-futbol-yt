@@ -31,3 +31,4 @@ x = t(.6); save("reja", sum(np.sin(2*np.pi*f*x)*np.exp(-x*d) for f,d in [(113,9)
 x = t(.35); save("error", np.sign(np.sin(2*np.pi*(170-90*x)*x))*env(.35,.004,7), .5)
 d=2.6; x = t(d); n = low(rng.normal(size=len(x)),9)-low(rng.normal(size=len(x)),60); save("publico", n*np.minimum(x/.25,1)*np.exp(-np.maximum(x-.9,0)*1.7)*(1+.25*np.sin(2*np.pi*5*x)))
 x = t(.7); save("silbato", np.sin(2*np.pi*2900*x+6*np.sin(2*np.pi*32*x))*np.minimum(x/.02,1)*np.minimum((.7-x)/.05,1), .5)
+d=6; n=rng.normal(size=int(R*d)); f=np.fft.rfft(n); q=np.fft.rfftfreq(len(n),1/R); save("lluvia", np.fft.irfft(f*np.clip(q/400,0,1)/(1+(q/2500)**2), len(n)), .6)  # ruido periódico: bucle sin corte

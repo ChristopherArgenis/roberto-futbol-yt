@@ -1,10 +1,10 @@
 # Short 04 · El partido más goleador del Barça: 7-2 al Racing
 
-**Estado:** borrador. Pendiente de aprobación del dueño: sin voz ni render hasta entonces.
+**Estado:** guion aprobado por el dueño el 2027-01-01. Pidió jugadores más parecidos a los reales: caricaturas propias, sin fotos ni escudos.
 **Partido:** LaLiga 2026/27, jornada 6, 16 de septiembre de 2026, Spotify Camp Nou.
 **Idea única:** nueve goles en una noche de diluvio, el partido del Barça con más goles de esta LaLiga en 2026.
 **Formato:** 1080×1920, unos 39 s (123 palabras). Roberto a cuadro (stickers) y como voz.
-**Imagen:** cancha y jugadores animados propios, con lluvia; sin escudos ni caras. En las jugadas se lee "Recreación
+**Imagen:** cancha y jugadores animados propios, con lluvia; sin escudos ni fotos. En las jugadas se lee "Recreación
 aproximada". Un marcador fijo va subiendo gol a gol.
 
 | # | Voz (Roberto) | Texto en pantalla | Imagen | Sticker |
@@ -36,11 +36,15 @@ Gabriel Jesus 79', Lamine Yamal 89'.
 - Penalti fallado por Lamine Yamal: [Oeste Ideas](https://oesteideas.com/2026/09/17/barcelona-goleo-racing-santander-7-2/).
 - Mayores goleadas: [Wikipedia](https://en.wikipedia.org/wiki/2026–27_FC_Barcelona_season). Primeras siete jornadas: [openfootball](https://github.com/openfootball/football.json). Resto: [Culerpedia](https://culerpedia.com/en/matches/).
 - 71 goles en 18 partidos: [AFP, en Unitel](https://unitel.bo/noticias/agencias/programa-de-la-jornada-de-laliga-y-clasificacion-OL25846901) y [La Quiniela](https://laquiniela.es/el-barcelona-de-flick-es-campeon-de-invierno-51-puntos-71-goles-y-una-racha-de-doce-victorias/).
+- Dorsales: [FC Barcelona](https://www.fcbarcelona.com/en/news/4570894/202627-first-team-jersey-numbers-confirmed). Peinado de Lamine Yamal (mayo de 2026): [Heraldo Deportes](https://www.heraldodeportes.com.mx/futbol/2026/5/27/lamine-yamal-neymar-sorprenden-con-nuevo-look-para-el-mundial-2026-fotos-68058.html).
 
 ## Diferencias entre fuentes
 - Minutos: varían uno o dos según el medio (Cancelo 7'-8', Maguette 29'-31', tercer gol de Raphinha 66'-68', Lamine 88'-90').
 - Futeros lista el 3-1 a nombre de Cancelo; la mayoría, también en su propio texto, lo da como autogol de Villalibre.
 - Penalti de Lamine: unos dicen que lo falló y otros que lo paró Agirrezabala. Se dice "falló".
+
+- No se encontró qué camiseta usó el Racing ese día: se dibuja la suya habitual, blanca y verde. El aspecto de los demás
+  jugadores es una caricatura aproximada, sin fuente que lo confirme para esa fecha.
 
 **Verificación:** contrastado el 2027-01-01 con resúmenes de búsqueda; las páginas completas no se pudieron abrir desde
 la sesión. Falta abrir los enlaces antes de publicar.

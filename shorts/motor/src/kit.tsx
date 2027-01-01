@@ -92,6 +92,7 @@ export const Subs = ({v}: {v: Voz}) => {
 	const pags: Palabra[][] = [];
 	let act: Palabra[] = [];
 	for (const p of v.palabras) {
+		if (act.length && [...act, p].map((x) => x.t).join(' ').length > 22) { pags.push(act); act = []; }
 		act.push(p);
 		const letras = act.map((x) => x.t).join(' ').length;
 		if (/[.,:?!…]$/.test(p.t) || act.length === 4 || letras > 19) { pags.push(act); act = []; }
