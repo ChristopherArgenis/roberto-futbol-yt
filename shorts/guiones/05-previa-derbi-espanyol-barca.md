@@ -1,6 +1,6 @@
 # Short 05 · Previa del derbi: Espanyol - Barça
 
-**Estado:** guion aprobado por el dueño el 2027-01-01. Video hecho, pendiente de su aprobación.
+**Estado:** guion y video aprobados por el dueño el 2027-01-01. Falta abrir las fuentes y revisar las bajas antes de publicar.
 **Partido:** LaLiga 2026/27, jornada 18, sábado 2 de enero de 2027, 21:00 (España), RCDE Stadium.
 **Caduca:** publicar antes del partido.
 **Idea única:** el Espanyol lleva casi 18 años sin ganarle al Barça en Liga. ¿Se acaba la racha?
