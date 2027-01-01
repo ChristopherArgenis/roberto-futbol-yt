@@ -25,7 +25,7 @@ Copiar la plantilla por cada video, en su sección.
 > Canal hecho por aficionados, sin relación con el FC Barcelona ni LaLiga.
 
 **Fuentes y créditos:** FC Barcelona, LaLiga, ESPN, Flashscore, beIN Sports, CBS Sports (enlaces en
-`shorts/guiones/01-como-ficha-el-barcelona.md`). Animación, música y efectos propios; voz sintética (Kokoro).
+`shorts/guiones/01-como-ficha-el-barcelona.md`). Animación, música y efectos propios; voz sintética (Qwen3-TTS).
 **Hashtags:** #Barça #DaniOlmo #LaLiga #Fichajes #Shorts
 **Miniatura:** primer cuadro del video.
 **Guion aprobado (fecha):** 2026-12-29

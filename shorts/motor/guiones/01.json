@@ -1,7 +1,7 @@
 {
  "aprobado": true,
  "escenas": [
-  "El Barça paga 55{cincuenta y cinco} millones por ti… y aun así no puedes jugar.",
+  "El Barça{Barsa} paga 55{cincuenta y cinco} millones por ti… y aun así no puedes jugar.",
   "Le pasó a Dani Olmo. Así ficha el Barça, en cuatro pasos.",
   "Uno: Deco,{Déco,} el director deportivo, y el entrenador definen qué jugador hace falta.",
   "Dos: se negocia con su club. Por Olmo, unos 55{cincuenta y cinco} millones más variables, según la prensa.",
@@ -9,6 +9,7 @@
   "Pero falta el cuatro, el más difícil: inscribirlo. LaLiga{La Liga} le pone a cada club un tope de gasto en plantilla. ¿No cabes? No juegas.",
   "Olmo se perdió las dos primeras jornadas. Lo inscribieron el mismo día de la tercera, tras la baja larga de Christensen.{Crístensen.}",
   "Entró al descanso… ¡y metió el gol de la victoria!",
-  "Por eso, fichar no termina con la firma. Porque…"
- ]
+  "Por eso, fichar no termina con la firma.{firma,} Porque…{porque}"
+ ],
+ "cola": "el Barsa paga millones por ti."
 }
