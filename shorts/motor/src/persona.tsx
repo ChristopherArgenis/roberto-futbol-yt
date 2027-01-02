@@ -2,7 +2,7 @@ import {C, T} from './kit';
 
 /** Caricaturas propias de futbolistas: peinado, barba, piel y dorsal. Sin fotos, escudos ni marcas. */
 type Pelo = 'rizos' | 'rizosCortos' | 'corto' | 'medio' | 'rapado';
-type Kit = 'barca' | 'espanyol' | 'racing' | 'portero' | 'porteroB';
+type Kit = 'barca' | 'espanyol' | 'madrid' | 'osasuna' | 'alaves' | 'atletico' | 'villarreal' | 'malaga' | 'racing' | 'portero' | 'porteroB';
 type Rasgos = {nombre: string; n?: number; kit: Kit; piel: string; pelo: Pelo; color: string; puntas?: string; barba: number; alto?: number; cejas?: number};
 export const GENTE = {
 	lamine: {nombre: 'LAMINE YAMAL', n: 10, kit: 'barca', piel: '#A56C47', pelo: 'rizos', color: '#1f140e', puntas: '#C9994C', barba: 0, cejas: 5},
@@ -20,6 +20,14 @@ export const GENTE = {
 	perico1: {nombre: '', kit: 'espanyol', piel: '#EDBB96', pelo: 'corto', color: '#3b281b', barba: 0.25},
 	perico2: {nombre: '', kit: 'espanyol', piel: '#DDA67E', pelo: 'medio', color: '#1f1510', barba: 0.6},
 	perico3: {nombre: '', kit: 'espanyol', piel: '#8A5A3C', pelo: 'rizosCortos', color: '#130d0a', barba: 0.2},
+	mbappe: {nombre: 'MBAPPÉ', n: 10, kit: 'madrid', piel: '#8F5B3D', pelo: 'rapado', color: '#120c09', barba: 0.18, cejas: 5},
+	fermin: {nombre: 'FERMÍN', n: 7, kit: 'barca', piel: '#F0C09C', pelo: 'medio', color: '#6b4527', barba: 0.15, cejas: 5},
+	budimir: {nombre: 'BUDIMIR', kit: 'osasuna', piel: '#EFBE9B', pelo: 'corto', color: '#4b3222', barba: 0.6, alto: 1.05},
+	boye: {nombre: 'BOYÉ', kit: 'alaves', piel: '#E6B089', pelo: 'corto', color: '#21160f', barba: 0.7},
+	grimaldo: {nombre: 'GRIMALDO', kit: 'atletico', piel: '#E8B48F', pelo: 'corto', color: '#2b1c13', barba: 0.65},
+	mikautadze: {nombre: 'MIKAUTADZE', kit: 'villarreal', piel: '#E9B793', pelo: 'corto', color: '#1d1410', barba: 0.6},
+	robertof: {nombre: 'ROBERTO FDEZ.', kit: 'espanyol', piel: '#EDBB96', pelo: 'corto', color: '#3a271a', barba: 0.35},
+	nino: {nombre: 'NIÑO', kit: 'malaga', piel: '#EFC09D', pelo: 'medio', color: '#4a3020', barba: 0.15},
 	meta: {nombre: 'AGIRREZABALA', kit: 'portero', piel: '#EBB893', pelo: 'corto', color: '#3b281b', barba: 0.3},
 	metaB: {nombre: '', kit: 'porteroB', piel: '#EFBD99', pelo: 'corto', color: '#4a3020', barba: 0.15},
 } satisfies Record<string, Rasgos>;
@@ -27,6 +35,12 @@ export type Quien = keyof typeof GENTE;
 const KIT: Record<Kit, {a: string; b: string; manga: string; short: string; media: string; num: string}> = {
 	barca: {a: '#163C86', b: '#A3123A', manga: '#163C86', short: '#14306B', media: '#14306B', num: C.oro},
 	espanyol: {a: '#F7F8FB', b: '#1F6FD1', manga: '#1F6FD1', short: '#1B57B0', media: '#1B57B0', num: '#fff'},
+	madrid: {a: '#FCFCFA', b: '#FCFCFA', manga: '#FCFCFA', short: '#F1F1EE', media: '#F1F1EE', num: '#26264f'},
+	osasuna: {a: '#C4122F', b: '#C4122F', manga: '#C4122F', short: '#14224A', media: '#14224A', num: '#fff'},
+	alaves: {a: '#1C50B5', b: '#F7F8FB', manga: '#1C50B5', short: '#1C50B5', media: '#F7F8FB', num: '#fff'},
+	atletico: {a: '#F7F8FB', b: '#CB2233', manga: '#CB2233', short: '#1E3A86', media: '#CB2233', num: '#fff'},
+	villarreal: {a: '#F7DC2E', b: '#F7DC2E', manga: '#F7DC2E', short: '#F7DC2E', media: '#F7DC2E', num: '#123'},
+	malaga: {a: '#F7F8FB', b: '#62B3E6', manga: '#62B3E6', short: '#F7F8FB', media: '#62B3E6', num: '#123'},
 	racing: {a: '#FBFBF7', b: '#FBFBF7', manga: '#138A4B', short: '#191b20', media: '#191b20', num: '#fff'},
 	portero: {a: '#F2C230', b: '#F2C230', manga: '#F2C230', short: '#F2C230', media: '#F2C230', num: '#222'},
 	porteroB: {a: '#35B57A', b: '#35B57A', manga: '#35B57A', short: '#35B57A', media: '#35B57A', num: '#fff'},
@@ -105,7 +119,7 @@ export const Persona = ({q, x, y, k = 1, pose = quieto(), espejo}: {q: Quien; x:
 			{r.n && <g transform={espejo ? 'translate(28 0) scale(-1 1) translate(-28 0)' : undefined}><T x={28} y={-152} s={30} c={c.num}>{r.n}</T></g>}
 			<path d="M-17 -335 V-300 H17 V-335Z" fill={r.piel} stroke={NEGRO} strokeWidth={5} /><path d="M-16 -326 Q0 -308 16 -326 V-314 H-16Z" fill="#000" opacity=".18" />
 			<clipPath id={id}><path d="M-20 -318 Q-58 -314 -68 -292 L-50 -182 H50 L68 -292 Q58 -314 20 -318 Q0 -296 -20 -318Z" /></clipPath>
-			<g clipPath={`url(#${id})`}><rect x={-80} y={-330} width={160} height={160} fill={c.a} />{(r.kit === 'barca' || r.kit === 'espanyol') && [-58, -12, 34].map((w) => <rect key={w} x={w} y={-330} width={24} height={160} fill={c.b} />)}{r.kit === 'racing' && <path d="M-80 -330 H-48 L-40 -170 H-80Z M80 -330 H48 L40 -170 H80Z" fill="#138A4B" />}<path d="M30 -330 L66 -290 L46 -170 H24 Q44 -240 30 -330Z" fill="#000" opacity=".13" /></g>
+			<g clipPath={`url(#${id})`}><rect x={-80} y={-330} width={160} height={160} fill={c.a} />{['barca', 'espanyol', 'alaves', 'atletico', 'malaga'].includes(r.kit) && [-58, -12, 34].map((w) => <rect key={w} x={w} y={-330} width={24} height={160} fill={c.b} />)}{r.kit === 'racing' && <path d="M-80 -330 H-48 L-40 -170 H-80Z M80 -330 H48 L40 -170 H80Z" fill="#138A4B" />}<path d="M30 -330 L66 -290 L46 -170 H24 Q44 -240 30 -330Z" fill="#000" opacity=".13" /></g>
 			<path d="M-20 -318 Q-58 -314 -68 -292 L-50 -182 H50 L68 -292 Q58 -314 20 -318 Q0 -296 -20 -318Z" fill="none" stroke={NEGRO} strokeWidth={5.5} strokeLinejoin="round" />
 			<Cabeza r={r} cara={pose.cara ?? 'feliz'} />
 			{pose.bi[0] <= -1.9 && brazo(hi, pose.bi)}{pose.bd[0] >= 1.9 && brazo(hd, pose.bd)}

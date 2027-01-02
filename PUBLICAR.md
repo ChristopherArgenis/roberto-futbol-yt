@@ -60,3 +60,13 @@ Copiar la plantilla por cada video, en su sección. En la descripción de los Sh
 **Guion aprobado (fecha):** 2027-01-01
 **Antes de publicar:** subirlo ANTES del partido (2 de enero, 21:00 de España). Revisar las bajas y a Lamine Yamal después
 de la rueda de prensa de Flick, y abrir los enlaces de las fuentes.
+
+### 06 · Los goleadores de LaLiga al cerrar 2026
+**Título:** Raphinha tiene más goles que 10 equipos de LaLiga
+**Fuentes y créditos:** AFP, OneFootball, Eurosport, Fútbol Centroamérica, El Gol Digital, Yahoo Sports, Soy Fútbol (enlaces
+en `shorts/guiones/06-goleadores-laliga-2026.md`). Animación, música y efectos propios; voz sintética (Qwen3-TTS).
+**Hashtags:** #Raphinha #Barça #LaLiga #Goleadores #Mbappé
+**Miniatura:** ver `shorts/miniaturas/` (mismo número).
+**Guion aprobado (fecha):** 2027-01-02
+**Antes de publicar:** abrir los enlaces de las fuentes. Los goles son del cierre de 2026; mejor publicarlo cuanto antes,
+porque la jornada 18 (2 al 4 de enero) los cambia.

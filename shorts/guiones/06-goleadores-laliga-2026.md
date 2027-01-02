@@ -1,9 +1,9 @@
 # Short 06 · Los goleadores de LaLiga al cerrar 2026
 
-**Estado:** borrador. Pendiente de aprobación del dueño: sin voz ni render hasta entonces.
+**Estado:** guion aprobado por el dueño el 2027-01-02. Video hecho, pendiente de su aprobación.
 **Corte de los datos:** 21 de diciembre de 2026, antes de la jornada 18 (2 al 4 de enero de 2027).
 **Idea única:** Raphinha lleva más goles él solo que cada uno de diez equipos de LaLiga.
-**Formato:** 1080×1920, unos 31 s (89 palabras). Roberto a cuadro (stickers) y como voz.
+**Formato:** 1080×1920, 36.6 s (89 palabras). Roberto a cuadro (stickers) y como voz.
 **Imagen:** caricaturas propias de los jugadores, sin fotos ni escudos. La tabla sube del último al primero.
 
 | # | Voz (Roberto) | Texto en pantalla | Imagen | Sticker |
