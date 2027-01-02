@@ -70,3 +70,14 @@ en `shorts/guiones/06-goleadores-laliga-2026.md`). Animación, música y efectos
 **Guion aprobado (fecha):** 2027-01-02
 **Antes de publicar:** abrir los enlaces de las fuentes. Los goles son del cierre de 2026; mejor publicarlo cuanto antes,
 porque la jornada 18 (2 al 4 de enero) los cambia.
+
+### 07 · Raphinha 2024 vs Raphinha 2026
+**Título:** Lo silbaban en su casa… y hoy es el capitán del Barça
+**Fuentes y créditos:** Tribuna, Bitbol, ESPN, beIN Sports, La Prensa, FC Barcelona, Soccerway, AFP, Excélsior, Ballondor.com,
+Crónica Global, Vozpópuli (enlaces en `shorts/guiones/07-raphinha-2024-vs-2026.md`). Animación, música y efectos propios; voz
+sintética (Qwen3-TTS).
+**Hashtags:** #Raphinha #Barça #Flick #LaLiga #FCBarcelona
+**Miniatura:** ver `shorts/miniaturas/` (mismo número).
+**Guion aprobado (fecha):** 2027-01-02
+**Antes de publicar:** abrir los enlaces de las fuentes. Los 24 goles son del cierre de 2026: si Raphinha marca en el derbi del
+2 de enero, actualizar la escena 6.

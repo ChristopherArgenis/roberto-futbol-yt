@@ -97,12 +97,13 @@ export const Cabeza = ({r, cara}: {r: Rasgos; cara: string}) => {
 };
 
 /** Pies en (0,0); alto ≈ 445·k. */
-export const Persona = ({q, x, y, k = 1, pose = quieto(), espejo}: {q: Quien; x: number; y: number; k?: number; pose?: Pose; espejo?: boolean}) => {
+export const Persona = ({q, x, y, k = 1, pose = quieto(), espejo, cap}: {q: Quien; x: number; y: number; k?: number; pose?: Pose; espejo?: boolean; cap?: boolean}) => {
 	const r: Rasgos = GENTE[q], c = KIT[r.kit], e = k * (r.alto ?? 1), id = `p-${q}`;
 	const hi: Pt = [-54, -296], hd: Pt = [54, -296], ci: Pt = [-24, -176], cd: Pt = [24, -176];
 	const brazo = (h: Pt, [a, b]: [number, number]) => { const m = punta(h, a, 60), f = punta(m, b, 58); return <g key={h[0]} strokeLinecap="round" strokeLinejoin="round" fill="none">
 		<path d={L(h, m, f)} stroke={NEGRO} strokeWidth={35} /><path d={L(h, m, f)} stroke={r.piel} strokeWidth={25} /><circle cx={f[0]} cy={f[1]} r={15} fill={r.kit.startsWith('portero') ? '#fff' : r.piel} stroke={NEGRO} strokeWidth={5} />
 		{!r.kit.startsWith('portero') && <path d={L(h, ent(h, m, 0.72))} stroke={NEGRO} strokeWidth={45} strokeLinecap="butt" />}<circle cx={h[0]} cy={h[1]} r={17} fill={c.manga} stroke="none" /><path d={r.kit.startsWith('portero') ? L(h, m, ent(m, f, 0.7)) : L(h, ent(h, m, 0.66))} stroke={c.manga} strokeWidth={r.kit.startsWith('portero') ? 28 : 36} strokeLinecap={r.kit.startsWith('portero') ? 'round' : 'butt'} />
+		{cap && h[0] > 0 && <><path d={L(ent(h, m, 0.3), ent(h, m, 0.66))} stroke={NEGRO} strokeWidth={46} strokeLinecap="butt" /><path d={L(ent(h, m, 0.34), ent(h, m, 0.62))} stroke="#F6C944" strokeWidth={40} strokeLinecap="butt" /><path d={L(ent(h, m, 0.44), ent(h, m, 0.52))} stroke="#D5202F" strokeWidth={40} strokeLinecap="butt" /></>}
 	</g>; };
 	const pierna = (h: Pt, [a, b]: [number, number], d: number) => { const m = punta(h, a, 84), f = punta(m, b, 82), g = (-b * 180) / Math.PI; return <g key={h[0]} strokeLinecap="round" strokeLinejoin="round" fill="none">
 		<path d={L(h, m, ent(m, f, 0.9))} stroke={NEGRO} strokeWidth={42} strokeLinecap="butt" /><path d={L(h, m, ent(m, f, 0.9))} stroke={r.piel} strokeWidth={31} strokeLinecap="butt" />
